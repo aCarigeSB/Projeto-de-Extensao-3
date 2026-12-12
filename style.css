@@ -148,6 +148,19 @@ body {
     font-weight: 800;
 }
 
+.imagem-ajuda {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.imagem-ajuda img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
 /* ---------------------------- BARRA LATERAL ---------------------------- */
 
 .pagina-conteudo {
@@ -182,6 +195,7 @@ body {
 .sidebar-info {
     max-height: 0;
     opacity: 0;
+    height: auto;
     overflow: hidden;
     transition: max-height 0.4s ease, opacity 0.3s ease;
 }
@@ -193,7 +207,7 @@ body {
 }
 
 .sidebar-adocao.expandida .sidebar-info {
-    max-height: 250px;
+    max-height: 2000px;
     opacity: 1;
 }
 
@@ -837,6 +851,7 @@ hr {
     .rodape-links {
         grid-column: 1;
     }
+    
 }
 
 @media (min-width: 768.01px) {
@@ -846,10 +861,17 @@ hr {
         pointer-events: none;
     }
 
-    .sidebar-info {
-        max-height: none;
+    .sidebar-adocao .sidebar-info {
+        max-height: none !important;
         opacity: 1;
+        height: auto;
         overflow: visible;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .sidebar-adocao {
+        height: fit-content;
     }
 
     #setaSidebar {
@@ -924,5 +946,15 @@ hr {
     .rodape-container {
         grid-template-columns: 1fr 1fr;
         gap: 20px;
+    }
+}
+
+@media (min-width: 768.01px) and (max-width: 1000px) {
+    .sidebar-info img {
+        width: 55%;
+        max-width: 220px;
+        height: auto;
+        display: block;
+        margin: 15px auto;
     }
 }
