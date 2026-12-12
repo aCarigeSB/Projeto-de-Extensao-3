@@ -6,75 +6,241 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
 	
 	<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
-	<link rel="stylesheet" href="style.css"> <title>placeholder</title> 
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css"> 
+	<title>placeholder</title> 
 	
 </head> 
 
 <body> 
-    
-<nav class="navbar sm:navbar-expand bg-1 fg-2">
-	<div class="container-fluid">
-		
-		<div class="container">
+    <!-- BARRA DE NAVEGAÇÃO -->
+<nav class="navbar sm:navbar-expand bg-1 fg-2 fundo-nav">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+      <img src="img/Logo - Aumigos.png" alt="Logo Aumigos" width="50" height="50">
+      <h1 class="logo d-none lg:d-inline-block mb-0">Abrigo Animais Aumigos</h1>
+    </a>
 
-    		<a class="navbar-brand" href="#">
-      			<img src="https://img.magnific.com/fotos-premium/globo-da-terra-a-noite-elementos-desta-imagem-fornecidos-pela-nasa-renderizacao-3d_924688-4494.jpg?semt=ais_hybrid&w=740&q=80" alt="Bootstrap" width="30" height="24">
-    		</a>
-  		</div>
-		
-    	<button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      		<span class="navbar-toggler-icon" aria-hidden="true"></span>
-    	</button>
-		
-    	<dialog class="drawer drawer-end" tabindex="-1" id="navbarNav" aria-labelledby="navbarNavLabel">
-			<div class="drawer-header">
-				<h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
-				<button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-			</div>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
 
-			<div class="drawer-body">
-				<ul class="navbar-nav">
-					<li class="nav-item">
-						<a class="nav-link active" aria-current="page" href="#">Home</a>
-					</li>
-					<li class="nav-item">
-						<a class="nav-link" href="#">Features</a>
-					</li>
-					<li class="nav-item">
-						<a class="nav-link" href="#">Pricing</a>
-					</li>
-					<li class="nav-item">
-						<a class="nav-link disabled" aria-disabled="true">Disabled</a>
-					</li>
-				</ul>
-			</div>
-
-    	</dialog>
-  	</div>
-</nav>
-
-<header> 
-
-	<div class="imgh">
-  <div class="texto">
-    <h1>Título</h1>
-    <p>Texto por cima da imagem.</p>
+    <dialog class="drawer drawer-end" tabindex="-1" id="navbarNav" aria-labelledby="navbarNavLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarNavLabel">Abrigo Animais Aumigos</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Início</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="ajudar.html">Como Ajudar</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#adocao">Adoção</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="sobre.html">Sobre Nós</a>
+          </li>
+        </ul>
+      </div>
+    </dialog>
   </div>
+</nav>
+    <!-- FINAL DA BARRA DE NAVEGAÇÃO -->
+    <!-- CABEÇALHO -->
+<header>
+    <div class="imgh">
+        <div class="texto">
+            <h1>Seja luz!</h1>
+            <p>Seu apoio ajuda a resgatar a dignidade de animais carentes vitimas da invisibilidade social.</p>
+            <a href="#apoio" class="btn-animal" id="btn-conhecer">Sobre a AUmigos</a>
+        </div>
+    </div>
+</header>
+
+<div class="container cards-sobrepostos">
+    <div class="row">
+
+        <div class="col-4 d-none lg:d-block">
+            <div class="imagem-apoio">
+                <img src="img/Pata.png" alt="Animais do abrigo">
+            </div>  
+        </div>
+
+        <div class="col-12 lg:col-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5>Não pode levar para casa?</h5>
+                    <p>Apadrinhe um AUmigo dentro do abrigo com contribuições a partir de R$ 1 !</p>
+                    <div class="botoes-apoio">
+                        <a href="#" class="botao-doacao">Faça uma Doação</a>
+                        <a href="ajudar.html" class="botao-ajuda">Apoiar de Outros Modos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-4 d-none lg:d-block">
+            <div class="imagem-apoio" style="transform: scaleX(-1) translateY(-45px);">
+                <img src="img/Pata.png" alt="Animais do abrigo">
+            </div>  
+        </div>
+    </div>
 </div>
-
-</header> 
-
-
-	<article> Artigo,Postagem,Informações.. </article> 
-	<section> Seção </section> 
-	<time> 09/08/2024 </time> 
-	<aside> Informações laterais </aside> 
-	<footer> Rodapé </footer> 
+    <!-- FIM DO CABEÇALHO -->
 
 
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-	<script src="js/supabase.js"></script>
-	<script src="js/animais.js"></script>
+    <!-- SEÇÃO DO CONTEÚDO DE ADOÇÃO -->
+<section class="pagina-conteudo">
+
+    <!-- BARRA LATERAL -->
+    <aside class="sidebar-adocao" id="sidebarAdocao">
+        <button class="sidebar-toggle" onclick="expandirSidebar()" aria-expanded="false" aria-controls="sidebarInfo">
+            <span>Adoção Responsável</span>
+            <span id="setaSidebar">＋</span>
+        </button>
+
+        <div class="sidebar-info" id="sidebarInfo">
+            <p> Adotar é um ato de amor e responsabilidade.Ajude um animal a encontrar um lar!</p>
+            <a href="adocao.html" class="btn btn-light">Saiba mais</a>
+        </div>
+    </aside>
+    <!-- FIM DA BARRA LATERAL -->
+
+<main class="conteudo-principal">
+
+    <h2 id="adocao">Conheça nossos animais</h2>
+    <div class="linha-subtitulo-filtro">
+    <p class="subtitulo">Eles estão esperando por uma família. Que tal conhecer seu novo melhor amigo?</p>
+
+    <!-- FILTROS -->
+<div class="area-filtros">
+
+    <button type="button" class="btn-filtro" id="btnAbrirFiltros" aria-expanded="false" aria-controls="caixaFiltros">
+        <span>Filtrar animais</span>
+        <span id="iconeFiltro">＋</span>
+    </button>
+
+    <div class="caixa-filtros" id="caixaFiltros" hidden>
+
+        <h5>Filtrar animais</h5>
+
+        <div class="filtro">
+            <label for="filtroNome">Nome</label>
+            <input type="text" id="filtroNome" placeholder="Pesquisar por nome...">
+        </div>
+
+        <div class="filtro">
+            <label for="filtroEspecie">Espécie</label>
+            <select id="filtroEspecie">
+                <option value="">Todas</option>
+                <option value="cachorro">Cachorro</option>
+                <option value="gato">Gato</option>
+            </select>
+        </div>
+
+        <div class="filtro">
+            <label for="filtroIdade">Idade</label>
+            <select id="filtroIdade">
+                <option value="">Todas</option>
+                <option value="filhote">Filhote (até 1 ano)</option>
+                <option value="adulto">Adulto (1 a 7 anos)</option>
+                <option value="idoso">Idoso (acima de 7 anos)</option>
+            </select>
+        </div>
+
+        <div class="filtro">
+            <label for="filtroSexo">Sexo</label>
+            <select id="filtroSexo">
+                <option value="">Todos</option>
+                <option value="macho">Macho</option>
+                <option value="femea">Fêmea</option>
+            </select>
+        </div>
+
+        <div class="botoes-filtro">
+
+            <button type="button" id="btnLimpar" class="btn-limpar">
+                Limpar
+            </button>
+
+            <button type="button" id="btnAplicar" class="btn-aplicar">
+                Aplicar filtros
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+</div>
+    <!-- FIM DOS FILTROS -->
+
+    <!-- CARDS POR JAVASCRIPT -->
+    <div class="cards-animais" id="listaAnimais"></div>
+
+    <p id="nenhumResultado" class="nenhum-resultado" hidden>
+        Nenhum animal encontrado com esses filtros.
+    </p>
+    <!-- FIM DOS CARDS POR JAVASCRIPT -->
+    <!-- FIM DOS PETS -->
+</main>
+
+</section>
+    
+    <!-- FIM DA SEÇÃO DO CONTEÚDO DE ADOÇÃO -->
+
+    <!-- RODAPÉ -->
+<footer class="rodape">
+    <div class="rodape-container">
+        <div class="rodape-info">
+            <div class="rodape-redes">
+                <a href="index.html" class="logo-ong">
+                    <img src="img/Logo - Aumigos.png" alt="Logo">
+                </a>
+            </div>
+            <p style="text-align: left; font-size: 14px;">
+                Associação sem fins lucrativos com principal objetivo de trabalhar para o resgate da vida e dignidade de animais vítimas de maus tratos e abandono. 
+            </p>
+
+            <div class="redes-sociais mt-4">
+                <a href="https://www.instagram.com/abrigoanimaisaumigos/" target="_blank">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="https://www.instagram.com/aumigos_adote/" target="_blank">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="https://web.facebook.com/abrigoanimaisaumigos/" target="_blank">
+                    <i class="bi bi-facebook"></i>
+                </a>
+            </div>
+        </div>
+        
+        <div class="rodape-links">
+            <h4>Navegação</h4>
+
+            <a href="ajudar.html">Como Ajudar</a>
+            <a href="#adocao">Adoção de Animais</a>
+            <a href="sobre.html">Sobre a Aumigos</a>
+        </div>
+        <div class="rodape-links">
+            <h4>Contatos</h4>
+
+            <span><i class="bi bi-globe-americas-fill"></i>⠀Salvador - Bahia</span>
+            <span><i class="bi bi-telephone-fill"></i>⠀(71) 4104-0116</span>
+            <a href="mailto:contato@abrigoanimaisaumigos.com.br"><i class="bi bi-envelope-fill"></i>⠀contato@abrigoanimaisaumigos.com.br</a>
+        </div>
+    </div>
+    <hr>
+    <p>2026 © Abrigo Animais Aumigos. Todos os direitos reservados.</p>
+</footer>
+    <!-- FIM DO RODAPÉ -->
+
+	<script src="js/script.js"></script>
+    <script src="js/animais.js"></script>
 	<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
 </body> 
 </html>
