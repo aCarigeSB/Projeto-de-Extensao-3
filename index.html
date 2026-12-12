@@ -13,7 +13,9 @@
 </head> 
 
 <body> 
-    <!-- BARRA DE NAVEGAÇÃO -->
+
+<!---------------------------- BARRA DE NAVEGAÇÃO ---------------------------->
+
 <nav class="navbar sm:navbar-expand bg-1 fg-2 fundo-nav">
   <div class="container">
     <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
@@ -49,14 +51,13 @@
     </dialog>
   </div>
 </nav>
-    <!-- FINAL DA BARRA DE NAVEGAÇÃO -->
-    <!-- CABEÇALHO -->
+<!---------------------------- FINAL DA BARRA DE NAVEGAÇÃO ---------------------------->
+<!---------------------------- CABEÇALHO ---------------------------->
 <header>
     <div class="imgh">
         <div class="texto">
-            <h1>Seja luz!</h1>
+            <h1>SEJA LUZ !</h1>
             <p>Seu apoio ajuda a resgatar a dignidade de animais carentes vitimas da invisibilidade social.</p>
-            <a href="#apoio" class="btn-animal" id="btn-conhecer">Sobre a AUmigos</a>
         </div>
     </div>
 </header>
@@ -71,17 +72,82 @@
         </div>
 
         <div class="col-12 lg:col-4">
-            <div class="card">
-                <div class="card-body">
-                    <h5>Não pode levar para casa?</h5>
-                    <p>Apadrinhe um AUmigo dentro do abrigo com contribuições a partir de R$ 1 !</p>
-                    <div class="botoes-apoio">
-                        <a href="#" class="botao-doacao">Faça uma Doação</a>
-                        <a href="ajudar.html" class="botao-ajuda">Apoiar de Outros Modos</a>
-                    </div>
-                </div>
+    <div class="card">
+        <div class="card-body">
+
+            <h5>Não pode levar para casa?</h5>
+            <p>Apadrinhe um AUmigo dentro do abrigo com contribuições a partir de R$ 1!</p>
+
+            <div class="botoes-apoio">
+                <button type="button" class="botao-doacao" id="botaoDoacao">
+                    Doação por PIX
+                </button>
+
+                <a href="ajudar.html" class="botao-ajuda">
+                    Outras Formas de Doar & Ajudar
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!---------------------------- POPOVER PIX ---------------------------->
+<div class="cartao-pix" id="cartaoPix">
+
+    <button type="button" class="fechar-pix" id="fecharPix">x</button>
+
+    <p>Seja a diferença na vida de quem só tem a gente !</p>
+    <hr>
+
+    <div class="lista-pix">
+
+        <div class="pix-item">
+            <p>PIX - BANCO BRADESCO (CNPJ)</p>
+            <div class="pix-linha">
+                <div class="chave-pix">31.062.829/0001-42</div>
+                <button type="button" class="copiar-pix" data-chave="31062829000142" title="Copiar">
+                    <i class="bi bi-copy"></i>
+                </button>
             </div>
         </div>
+
+        <div class="pix-item">
+            <p>PIX - BANCO ITAÚ (Celular)</p>
+            <div class="pix-linha">
+                <div class="chave-pix">(71) 99334-0018</div>
+                <button type="button" class="copiar-pix" data-chave="71993340018" title="Copiar">
+                    <i class="bi bi-copy"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="pix-item">
+            <p>PIX - BANCO NUBANK (Celular)</p>
+            <div class="pix-linha">
+                <div class="chave-pix">(71) 99197-7625</div>
+                
+                <button type="button" class="copiar-pix" data-chave="71991977625" title="Copiar">
+                    <i class="bi bi-copy"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="pix-item">
+            <p>PAYPAL</p>
+            <div class="pix-linha">
+                <div class="chave-pix">cris_soniabraga@hotmail.com</div>
+                <button type="button" class="copiar-pix" data-chave="cris_soniabraga@hotmail.com" title="Copiar">
+                    <i class="bi bi-copy"></i>
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <p id="mensagemPix" class="mensagem-pix"></p>
+
+</div>
 
         <div class="col-4 d-none lg:d-block">
             <div class="imagem-apoio" style="transform: scaleX(-1) translateY(-45px);">
@@ -90,110 +156,125 @@
         </div>
     </div>
 </div>
-    <!-- FIM DO CABEÇALHO -->
 
+<!---------------------------- FIM DO CABEÇALHO ---------------------------->
+<!---------------------------- SEÇÃO DO CONTEÚDO DE ADOÇÃO ---------------------------->
 
-    <!-- SEÇÃO DO CONTEÚDO DE ADOÇÃO -->
-<section class="pagina-conteudo">
+<div class="container">
+    <div class="row g-4">
 
-    <!-- BARRA LATERAL -->
-    <aside class="sidebar-adocao" id="sidebarAdocao">
-        <button class="sidebar-toggle" onclick="expandirSidebar()" aria-expanded="false" aria-controls="sidebarInfo">
-            <span>Adoção Responsável</span>
-            <span id="setaSidebar">＋</span>
-        </button>
+        <!-- BARRA LATERAL -->
+        <aside class="col-12 lg:col-3">
+            <div class="sidebar-adocao" id="sidebarAdocao">
 
-        <div class="sidebar-info" id="sidebarInfo">
-            <p> Adotar é um ato de amor e responsabilidade.Ajude um animal a encontrar um lar!</p>
-            <a href="adocao.html" class="btn btn-light">Saiba mais</a>
-        </div>
-    </aside>
-    <!-- FIM DA BARRA LATERAL -->
+                <button class="sidebar-toggle" onclick="expandirSidebar()" aria-expanded="false" aria-controls="sidebarInfo">
+                    
+                    <span>SAIBA COMO ADOTAR DE FORMA RESPONSÁVEL !</span>
+                    <span id="setaSidebar">＋</span>
+                </button>
 
-<main class="conteudo-principal">
+                <div class="sidebar-info" id="sidebarInfo">
+                    <p> A adoção responsável de animais é uma maneira poderosa de combater essa triste realidade do abandono.</p>
+                    <p>Essa atitude salva vidas, proporcionando um lar repleto de amor e ambiente seguro aos pets, contudo, considere aspectos como:</p>
 
-    <h2 id="adocao">Conheça nossos animais</h2>
-    <div class="linha-subtitulo-filtro">
-    <p class="subtitulo">Eles estão esperando por uma família. Que tal conhecer seu novo melhor amigo?</p>
+                    <span style="color: rgb(15, 15, 15);"> ● Tempo para estimular físicos e mentais;<br>
+                     ● Cuidado com uma dieta saudável;<br>
+                     ● Estar em dia com as vacinas;<br>
+                     ● Realizar visitas periódicas ao veterinário.<br><br></span>
+                    <a href="https://www.petz.com.br/blog/adocao-responsavel/" class="btn btn-limpar">Saiba mais</a>
 
-    <!-- FILTROS -->
-<div class="area-filtros">
+                    <div><img src="img/Ajuda Água.png" width="320px" style="margin-top: 20px;"> </div>
+                </div>
 
-    <button type="button" class="btn-filtro" id="btnAbrirFiltros" aria-expanded="false" aria-controls="caixaFiltros">
-        <span>Filtrar animais</span>
-        <span id="iconeFiltro">＋</span>
-    </button>
+            </div>
+        </aside>
 
-    <div class="caixa-filtros" id="caixaFiltros" hidden>
+<!---------------------------- FIM DA BARRA LATERAL ---------------------------->
 
-        <h5>Filtrar animais</h5>
+        <main class="col-12 lg:col-9 conteudo-principal">
 
-        <div class="filtro">
-            <label for="filtroNome">Nome</label>
-            <input type="text" id="filtroNome" placeholder="Pesquisar por nome...">
-        </div>
+            <h2 id="adocao">Que tal conhecer seu novo melhor AUmigo?</h2>
 
-        <div class="filtro">
-            <label for="filtroEspecie">Espécie</label>
-            <select id="filtroEspecie">
-                <option value="">Todas</option>
-                <option value="cachorro">Cachorro</option>
-                <option value="gato">Gato</option>
-            </select>
-        </div>
+            <div class="linha-subtitulo-filtro">
+                <p class="subtitulo">Esses são nossos animais! Quatro patas, um coração, amor infinito. </p>
 
-        <div class="filtro">
-            <label for="filtroIdade">Idade</label>
-            <select id="filtroIdade">
-                <option value="">Todas</option>
-                <option value="filhote">Filhote (até 1 ano)</option>
-                <option value="adulto">Adulto (1 a 7 anos)</option>
-                <option value="idoso">Idoso (acima de 7 anos)</option>
-            </select>
-        </div>
+                <!-- FILTROS -->
+                <div class="area-filtros">
 
-        <div class="filtro">
-            <label for="filtroSexo">Sexo</label>
-            <select id="filtroSexo">
-                <option value="">Todos</option>
-                <option value="macho">Macho</option>
-                <option value="femea">Fêmea</option>
-            </select>
-        </div>
+                    <button type="button" class="btn-filtro" id="btnAbrirFiltros" aria-expanded="false" aria-controls="caixaFiltros">
+                        <span>Filtrar animais</span>
+                        <span id="iconeFiltro">＋</span>
+                    </button>
 
-        <div class="botoes-filtro">
+                    <div class="caixa-filtros" id="caixaFiltros" hidden>
 
-            <button type="button" id="btnLimpar" class="btn-limpar">
-                Limpar
-            </button>
+                        <h5>Filtrar animais</h5>
 
-            <button type="button" id="btnAplicar" class="btn-aplicar">
-                Aplicar filtros
-            </button>
+                        <div class="filtro">
+                            <label for="filtroNome">Nome</label>
+                            <input type="text" id="filtroNome" placeholder="Pesquisar por nome...">
+                        </div>
 
-        </div>
+                        <div class="filtro">
+                            <label for="filtroEspecie">Espécie</label>
+                            <select id="filtroEspecie">
+                                <option value="">Todas</option>
+                                <option value="cachorro">Cachorro</option>
+                                <option value="gato">Gato</option>
+                            </select>
+                        </div>
 
+                        <div class="filtro">
+                            <label for="filtroIdade">Idade</label>
+                            <select id="filtroIdade">
+                                <option value="">Todas</option>
+                                <option value="filhote">Filhote (até 1 ano)</option>
+                                <option value="adulto">Adulto (1 a 7 anos)</option>
+                                <option value="idoso">Idoso (acima de 7 anos)</option>
+                            </select>
+                        </div>
+
+                        <div class="filtro">
+                            <label for="filtroSexo">Sexo</label>
+                            <select id="filtroSexo">
+                                <option value="">Todos</option>
+                                <option value="macho">Macho</option>
+                                <option value="femea">Fêmea</option>
+                            </select>
+                        </div>
+
+                        <div class="botoes-filtro">
+
+                            <button type="button" id="btnLimpar" class="btn-limpar">
+                                Limpar
+                            </button>
+
+                            <button type="button" id="btnAplicar" class="btn-aplicar">
+                                Aplicar filtros
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>  
+            </div>
+
+<!---------------------------- FIM DOS FILTROS ---------------------------->
+<!---------------------------- CARDS POR JAVASCRIPT ---------------------------->
+            <div class="cards-animais" id="listaAnimais"></div>
+
+            <p id="nenhumResultado" class="nenhum-resultado" hidden>
+                Nenhum animal encontrado com esses filtros.
+            </p>
+<!---------------------------- FIM DOS CARDS POR JAVASCRIPT ---------------------------->
+<!---------------------------- FIM DOS PETS ----------------------------->
+        </main>
     </div>
-
 </div>
-</div>
-    <!-- FIM DOS FILTROS -->
-
-    <!-- CARDS POR JAVASCRIPT -->
-    <div class="cards-animais" id="listaAnimais"></div>
-
-    <p id="nenhumResultado" class="nenhum-resultado" hidden>
-        Nenhum animal encontrado com esses filtros.
-    </p>
-    <!-- FIM DOS CARDS POR JAVASCRIPT -->
-    <!-- FIM DOS PETS -->
-</main>
-
-</section>
     
-    <!-- FIM DA SEÇÃO DO CONTEÚDO DE ADOÇÃO -->
+<!---------------------------- FIM DA SEÇÃO DO CONTEÚDO DE ADOÇÃO ---------------------------->
+<!---------------------------- RODAPÉ ---------------------------->
 
-    <!-- RODAPÉ -->
 <footer class="rodape">
     <div class="rodape-container">
         <div class="rodape-info">
@@ -237,7 +318,8 @@
     <hr>
     <p>2026 © Abrigo Animais Aumigos. Todos os direitos reservados.</p>
 </footer>
-    <!-- FIM DO RODAPÉ -->
+
+<!---------------------------- FIM DO RODAPÉ ---------------------------->
 
 	<script src="js/script.js"></script>
     <script src="js/animais.js"></script>

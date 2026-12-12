@@ -1,76 +1,76 @@
 
-/* ==========================================
-   1. CADASTRO DOS ANIMAIS
-========================================== */
+// ---------------------------- CADASTRO DOS ANIMAIS ----------------------------
 
 const animais = [
 
     {
         id: 1,
-        nome: "Rex",
+        nome: "Julieta",
         especie: "cachorro",
-        idade: "adulto",
-        sexo: "macho",
+        idade: "filhote",
+        sexo: "femea",
         porte: "Médio",
-        foto: "imagens/cachorro1.jpg"
+        descricao: " ",
+        foto: "img/animais/Julieta.png"
     },
 
     {
         id: 2,
-        nome: "Luna",
-        especie: "gato",
+        nome: "Romeu",
+        especie: "cachorro",
         idade: "filhote",
-        sexo: "femea",
-        porte: "Pequeno",
-        foto: "imagens/gato1.jpg"
+        sexo: "macho",
+        porte: "Médio",
+        descricao: " ",
+        foto: "img/animais/Romeu.png"
     },
 
     {
         id: 3,
-        nome: "Thor",
+        nome: "Sophia",
         especie: "cachorro",
-        idade: "jovem",
-        sexo: "macho",
-        porte: "Grande",
-        foto: "imagens/cachorro2.jpg"
+        idade: "adulto",
+        sexo: "femea",
+        porte: "Médio",
+        descricao: "Vermifugada, Castrada, Vacinada",
+        foto: "img/animais/Sophia.png"
     },
 
     {
         id: 4,
-        nome: "Oliver",
-        especie: "gato",
+        nome: "Ben-Hur",
+        especie: "cachorro",
         idade: "adulto",
         sexo: "macho",
-        porte: "Pequeno",
-        foto: "imagens/gato2.jpg"
+        porte: "Médio",
+        descricao: "Vermifugado, Castrado, Vacinado",
+        foto: "img/animais/Ben-Hur.png"
     },
 
     {
         id: 5,
-        nome: "Mel",
+        nome: "Quinzinho",
         especie: "cachorro",
-        idade: "jovem",
-        sexo: "femea",
+        idade: "adulto",
+        sexo: "macho",
         porte: "Médio",
-        foto: "imagens/cachorro3.jpg"
+        descricao: "Vermifugado, Castrado, Vacinado",
+        foto: "img/animais/Quinzinho.png"
     },
 
     {
         id: 6,
-        nome: "Nina",
-        especie: "gato",
-        idade: "filhote",
-        sexo: "femea",
-        porte: "Pequeno",
-        foto: "imagens/gato3.jpg"
+        nome: "Toquinho",
+        especie: "cachorro",
+        idade: "adulto",
+        sexo: "macho",
+        porte: "Médio",
+        foto: "img/animais/Toquinho.png"
     }
 
 ];
 
-
-/* ==========================================
-   2. ELEMENTOS HTML
-========================================== */
+// ---------------------------- ELEMENTOS HTML ----------------------------
 
 const listaAnimais = document.getElementById("listaAnimais");
 
@@ -90,9 +90,7 @@ const btnAplicar = document.getElementById("btnAplicar");
 const btnLimpar = document.getElementById("btnLimpar");
 
 
-/* ==========================================
-   3. GERAR OS CARDS AUTOMATICAMENTE
-========================================== */
+// ---------------------------- GERAR OS CARDS ----------------------------
 
 function gerarCards(lista) {
 
@@ -103,31 +101,22 @@ function gerarCards(lista) {
         const card = document.createElement("div");
         card.classList.add("card", "card-animal");
 
-        // IMAGEM
         const imagem = document.createElement("img");
 
         imagem.src = animal.foto;
         imagem.alt = animal.nome;
         imagem.classList.add("card-img-top");
 
-        // CORPO DO CARD
         const corpo = document.createElement("div");
         corpo.classList.add("card-body");
 
-        // NOME
         const titulo = document.createElement("h5");
 
         titulo.classList.add("card-title");
         titulo.textContent = animal.nome;
 
-        // INFORMAÇÕES
-        const descricao = document.createElement("p");
-
-        descricao.classList.add("card-text");
-
-        const especie = animal.especie === "gato"
-            ? "Gato"
-            : "Cachorro";
+        const informacoes = document.createElement("p");
+        informacoes.classList.add("card-text");
 
         const sexo = animal.sexo === "femea"
             ? "Fêmea"
@@ -136,40 +125,33 @@ function gerarCards(lista) {
         const idade = animal.idade.charAt(0).toUpperCase()
             + animal.idade.slice(1);
 
-        descricao.textContent =
-            `${especie} • ${sexo} • ${idade} • Porte ${animal.porte}`;
+        informacoes.textContent =
+            `${sexo} • ${idade} • Porte ${animal.porte}`;
 
-        // BOTÃO CONHECER
+        const descricao = document.createElement("p");
+        descricao.classList.add("card-text");
+        descricao.textContent = animal.descricao || "Conheça esse AUmigo!";
+
         const botao = document.createElement("a");
 
-        botao.href = `animal.html?id=${encodeURIComponent(animal.id)}`;
+        botao.href = "https://www.instagram.com/aumigos_adote/";
+        botao.target = "_blank";
         botao.classList.add("btn", "btn-animal");
         botao.textContent = "Conhecer";
 
-        // MONTAGEM
-        corpo.append(titulo, descricao, botao);
-
+        corpo.append(titulo, informacoes, descricao, botao);
         card.append(imagem, corpo);
 
         listaAnimais.appendChild(card);
 
     });
 
-    // CONTADOR
-    contadorAnimais.textContent =
-        lista.length + (lista.length === 1
-            ? " animal encontrado"
-            : " animais encontrados");
-
-    // MENSAGEM DE RESULTADO VAZIO
     nenhumResultado.hidden = lista.length > 0;
 
 }
 
 
-/* ==========================================
-   4. FILTRAR OS ANIMAIS
-========================================== */
+// ---------------------------- FILTROS ----------------------------
 
 function filtrarAnimais() {
 
@@ -205,9 +187,7 @@ function filtrarAnimais() {
 }
 
 
-/* ==========================================
-   5. ABRIR E FECHAR A CAIXA DE FILTROS
-========================================== */
+// ---------------------------- CAIXA DE FILTROS ----------------------------
 
 btnAbrirFiltros.addEventListener("click", () => {
 
@@ -224,11 +204,6 @@ btnAbrirFiltros.addEventListener("click", () => {
 
 });
 
-
-/* ==========================================
-   6. APLICAR FILTROS
-========================================== */
-
 btnAplicar.addEventListener("click", () => {
 
     filtrarAnimais();
@@ -241,11 +216,6 @@ btnAplicar.addEventListener("click", () => {
 
 });
 
-
-/* ==========================================
-   7. LIMPAR FILTROS
-========================================== */
-
 btnLimpar.addEventListener("click", () => {
 
     filtroNome.value = "";
@@ -257,9 +227,6 @@ btnLimpar.addEventListener("click", () => {
 
 });
 
-
-/* ==========================================
-   8. INICIALIZAÇÃO
-========================================== */
+// ---------------------------- INICIALIZANDO ----------------------------
 
 gerarCards(animais);
