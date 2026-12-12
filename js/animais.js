@@ -11,7 +11,7 @@ const animais = [
         sexo: "femea",
         porte: "Médio",
         descricao: " ",
-        foto: "img/animais/Julieta.png"
+        foto: "img/Animais/Julieta.png"
     },
 
     {
@@ -22,7 +22,7 @@ const animais = [
         sexo: "macho",
         porte: "Médio",
         descricao: " ",
-        foto: "img/animais/Romeu.png"
+        foto: "img/Animais/Romeu.png"
     },
 
     {
@@ -33,7 +33,7 @@ const animais = [
         sexo: "femea",
         porte: "Médio",
         descricao: "Vermifugada, Castrada, Vacinada",
-        foto: "img/animais/Sophia.png"
+        foto: "img/Animais/Sophia.png"
     },
 
     {
@@ -44,7 +44,7 @@ const animais = [
         sexo: "macho",
         porte: "Médio",
         descricao: "Vermifugado, Castrado, Vacinado",
-        foto: "img/animais/Ben-Hur.png"
+        foto: "img/Animais/Ben-Hur.png"
     },
 
     {
@@ -55,7 +55,7 @@ const animais = [
         sexo: "macho",
         porte: "Médio",
         descricao: "Vermifugado, Castrado, Vacinado",
-        foto: "img/animais/Quinzinho.png"
+        foto: "img/Animais/Quinzinho.png"
     },
 
     {
@@ -65,7 +65,7 @@ const animais = [
         idade: "adulto",
         sexo: "macho",
         porte: "Médio",
-        foto: "img/animais/Toquinho.png"
+        foto: "img/Animais/Toquinho.png"
     }
 
 ];
